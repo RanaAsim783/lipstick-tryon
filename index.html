@@ -1,0 +1,66 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0"/>
+  <title>Lipstick Try-On</title>
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+
+  <div class="page-header">
+    <h1>Virtual Lipstick Try-On</h1>
+    <p class="subtitle">Pick a shade and see it on you instantly</p>
+  </div>
+
+  <!-- Product grid — built automatically by app.js -->
+  <div class="product-grid" id="product-grid"></div>
+
+  <!-- Modal overlay -->
+  <div class="modal-overlay" id="modal-overlay">
+    <div class="modal">
+
+      <button class="modal-close" id="modal-close">✕</button>
+      <h2 class="modal-shade-name" id="modal-shade-name">Try Shade</h2>
+
+      <!-- Step 1 inside modal: pick input method -->
+      <div class="modal-options" id="modal-options">
+
+        <div class="modal-option" id="opt-upload">
+          <div class="option-icon">🖼️</div>
+          <div class="option-label">Upload Photo</div>
+        </div>
+
+        <div class="modal-divider">OR</div>
+
+        <div class="modal-option" id="opt-camera">
+          <div class="option-icon">📷</div>
+          <div class="option-label">Live Capture</div>
+        </div>
+
+      </div>
+
+      <!-- Hidden file input -->
+      <input type="file" id="upload-input" accept="image/*" style="display:none;" />
+
+      <!-- Camera preview -->
+      <div class="modal-camera" id="modal-camera">
+        <video id="video" autoplay playsinline></video>
+        <button class="action-btn" id="capture-btn">Take Photo</button>
+      </div>
+
+      <!-- Result -->
+      <div class="modal-result" id="modal-result">
+        <canvas id="canvas"></canvas>
+        <p id="status-msg" class="status-msg"></p>
+        <button class="retake-btn" id="retake-btn">↩ Try Another Photo</button>
+      </div>
+
+    </div>
+  </div>
+
+  <script src="https://cdn.jsdelivr.net/npm/@mediapipe/face_mesh/face_mesh.js"></script>
+  <script src="app.js"></script>
+
+</body>
+</html>

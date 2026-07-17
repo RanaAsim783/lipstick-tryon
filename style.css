@@ -1,0 +1,287 @@
+/* ── Reset ── */
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+body {
+  font-family: 'Segoe UI', sans-serif;
+  background-color: #fff;
+  color: #222;
+}
+
+/* ── Page Header ── */
+.page-header {
+  text-align: center;
+  padding: 40px 20px 20px;
+}
+
+.page-header h1 {
+  font-size: 32px;
+  color: #1a1a1a;
+  letter-spacing: 1px;
+  margin-bottom: 8px;
+}
+
+.subtitle {
+  font-size: 15px;
+  color: #888;
+}
+
+/* ── Product Grid ── */
+.product-grid {
+  display: grid;
+  grid-template-columns: repeat(4, 1fr);
+  gap: 32px 24px;
+  max-width: 1100px;
+  margin: 40px auto;
+  padding: 0 24px 60px;
+}
+
+/* ── Product Card ── */
+.product-card {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  gap: 14px;
+}
+
+.lipstick-img-wrapper {
+  width: 100%;
+  aspect-ratio: 3/4;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  background: #f9f9f9;
+  border-radius: 8px;
+  overflow: hidden;
+}
+
+.lipstick-img-wrapper svg {
+  width: 70%;
+  height: 70%;
+}
+
+.try-shade-btn {
+  width: 100%;
+  padding: 13px 10px;
+  background-color: #D4A017;
+  color: #fff;
+  border: none;
+  border-radius: 6px;
+  font-size: 16px;
+  font-weight: 600;
+  cursor: pointer;
+  letter-spacing: 0.5px;
+  transition: background 0.2s, transform 0.1s;
+}
+
+.try-shade-btn:hover {
+  background-color: #b8860b;
+  transform: translateY(-1px);
+}
+
+.try-shade-btn:active {
+  transform: translateY(0px);
+}
+
+.product-name {
+  font-size: 13px;
+  color: #444;
+  text-align: center;
+  line-height: 1.5;
+  max-width: 160px;
+}
+
+/* ── Modal Overlay ── */
+.modal-overlay {
+  display: none;
+  position: fixed;
+  inset: 0;
+  background: rgba(0, 0, 0, 0.55);
+  z-index: 1000;
+  align-items: center;
+  justify-content: center;
+}
+
+.modal-overlay.active {
+  display: flex;
+}
+
+.modal {
+  background: #fff;
+  border-radius: 16px;
+  padding: 36px 32px;
+  width: 90%;
+  max-width: 480px;
+  position: relative;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  gap: 20px;
+  max-height: 90vh;
+  overflow-y: auto;
+}
+
+.modal-close {
+  position: absolute;
+  top: 14px;
+  right: 18px;
+  background: none;
+  border: none;
+  font-size: 20px;
+  cursor: pointer;
+  color: #888;
+  transition: color 0.2s;
+}
+
+.modal-close:hover {
+  color: #222;
+}
+
+.modal-shade-name {
+  font-size: 20px;
+  color: #1a1a1a;
+  text-align: center;
+}
+
+/* ── Modal Input Options ── */
+.modal-options {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  gap: 20px;
+  width: 100%;
+}
+
+.modal-option {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  gap: 10px;
+  padding: 20px 28px;
+  border: 2px solid #e0e0e0;
+  border-radius: 12px;
+  cursor: pointer;
+  transition: border 0.2s, background 0.2s;
+  flex: 1;
+}
+
+.modal-option:hover {
+  border-color: #D4A017;
+  background: #fffbf0;
+}
+
+.option-icon {
+  font-size: 32px;
+}
+
+.option-label {
+  font-size: 14px;
+  font-weight: 600;
+  color: #333;
+}
+
+.modal-divider {
+  font-size: 14px;
+  font-weight: bold;
+  color: #aaa;
+}
+
+/* ── Camera inside Modal ── */
+.modal-camera {
+  display: none;
+  flex-direction: column;
+  align-items: center;
+  gap: 14px;
+  width: 100%;
+}
+
+.modal-camera.active {
+  display: flex;
+}
+
+video {
+  width: 100%;
+  border-radius: 10px;
+  border: 2px solid #e0e0e0;
+  background: #000;
+}
+
+/* ── Result inside Modal ── */
+.modal-result {
+  display: none;
+  flex-direction: column;
+  align-items: center;
+  gap: 14px;
+  width: 100%;
+}
+
+.modal-result.active {
+  display: flex;
+}
+
+#canvas {
+  width: 100%;
+  border-radius: 10px;
+  border: 2px solid #e0e0e0;
+}
+
+.status-msg {
+  font-size: 13px;
+  color: #D4A017;
+  text-align: center;
+  min-height: 18px;
+}
+
+/* ── Action Buttons ── */
+.action-btn {
+  padding: 12px 32px;
+  background-color: #D4A017;
+  color: #fff;
+  border: none;
+  border-radius: 25px;
+  font-size: 15px;
+  font-weight: 600;
+  cursor: pointer;
+  transition: background 0.2s;
+}
+
+.action-btn:hover {
+  background-color: #b8860b;
+}
+
+.retake-btn {
+  padding: 10px 24px;
+  background: #fff;
+  color: #D4A017;
+  border: 2px solid #D4A017;
+  border-radius: 25px;
+  font-size: 14px;
+  cursor: pointer;
+  transition: all 0.2s;
+}
+
+.retake-btn:hover {
+  background: #D4A017;
+  color: #fff;
+}
+
+/* ── Mobile ── */
+@media (max-width: 768px) {
+  .product-grid {
+    grid-template-columns: repeat(2, 1fr);
+    gap: 24px 16px;
+  }
+}
+
+@media (max-width: 420px) {
+  .product-grid {
+    grid-template-columns: repeat(1, 1fr);
+  }
+
+  .modal {
+    padding: 28px 20px;
+  }
+}

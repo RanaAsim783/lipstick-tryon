@@ -1,0 +1,88 @@
+{
+  "shades": [
+    {
+      "id": 1,
+      "name": "Bare Skin",
+      "hex": "#C68642",
+      "family": "Nudes",
+      "finish": "matte"
+    },
+    {
+      "id": 2,
+      "name": "Soft Beige",
+      "hex": "#D4A574",
+      "family": "Nudes",
+      "finish": "gloss"
+    },
+    {
+      "id": 3,
+      "name": "Warm Sand",
+      "hex": "#C19A6B",
+      "family": "Nudes",
+      "finish": "matte"
+    },
+    {
+      "id": 4,
+      "name": "Petal Pink",
+      "hex": "#F4A7BB",
+      "family": "Pinks",
+      "finish": "gloss"
+    },
+    {
+      "id": 5,
+      "name": "Rose Blush",
+      "hex": "#E8769A",
+      "family": "Pinks",
+      "finish": "matte"
+    },
+    {
+      "id": 6,
+      "name": "Hot Pink",
+      "hex": "#E91E8C",
+      "family": "Pinks",
+      "finish": "gloss"
+    },
+    {
+      "id": 7,
+      "name": "Classic Red",
+      "hex": "#C0392B",
+      "family": "Reds",
+      "finish": "matte"
+    },
+    {
+      "id": 8,
+      "name": "Cherry Red",
+      "hex": "#A93226",
+      "family": "Reds",
+      "finish": "gloss"
+    },
+    {
+      "id": 9,
+      "name": "Coral Flame",
+      "hex": "#E8562A",
+      "family": "Reds",
+      "finish": "gloss"
+    },
+    {
+      "id": 10,
+      "name": "Deep Berry",
+      "hex": "#6D2B4E",
+      "family": "Berries",
+      "finish": "matte"
+    },
+    {
+      "id": 11,
+      "name": "Plum Kiss",
+      "hex": "#7B3F6E",
+      "family": "Berries",
+      "finish": "gloss"
+    },
+    {
+      "id": 12,
+      "name": "Dark Wine",
+      "hex": "#4A0E2E",
+      "family": "Berries",
+      "finish": "matte"
+    }
+  ]
+}
